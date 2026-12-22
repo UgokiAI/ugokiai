@@ -102,6 +102,10 @@
   .refs li { margin-bottom: 6px; }
   .refs b { color: var(--ink); }
   .credits .note { margin: 20px 0 0; font-size: 13px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 14px; }
+  .xlink { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; color: var(--ink);
+           border: 1px solid var(--line); background: var(--panel); }
+  .xlink:hover { color: var(--accent); }
+  .xlogo { width: 16px; height: 16px; }
   .notes { font-size: 14px; color: var(--muted); }
   .notes h3 { color: var(--ink); font-size: 16px; margin: 24px 0 4px; }
   .notes ul { margin: 0; padding-left: 1.2em; }
@@ -112,7 +116,7 @@
 
   @media (max-width: 860px) {
     nav { display: none; }
-    header .btn { margin-left: auto; }
+    .xlink { margin-left: auto; }
     .hero { padding-top: 40px; }
     .hero .wrap { grid-template-columns: 1fr; gap: 32px; }
     .hero-video .mascot { width: 72px; left: -8px; bottom: -24px; }
@@ -136,6 +140,7 @@
       <a href="#data">学習データ</a>
       <a href="#notes">ご利用にあたって</a>
     </nav>
+    <a class="xlink" href="https://x.com/real_UgokiAI" target="_blank" rel="noopener" aria-label="Ugoki AI の X（旧 Twitter）"><svg class="xlogo" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
     <a class="btn btn-primary" href="https://huggingface.co/spaces/KanameYOkoYAMA/ugoki-studio" target="_blank" rel="noopener">デモを試す</a>
   </div>
 </header>
@@ -261,7 +266,7 @@
   <section id="news">
     <div class="wrap">
       <h2>更新情報</h2>
-      <p class="sub">Ugoki Studio の更新です。</p>
+      <p class="sub">Ugoki Studio の更新です。新しい動きのサンプルや最新情報は <a href="https://x.com/real_UgokiAI" target="_blank" rel="noopener">X（@real_UgokiAI）</a> で発信しています。</p>
       <ul class="news">
         <li><time datetime="2026-12-18">2026.12.18</time><span class="ver">v2.1</span>
           <span>上半身の動きを別の文で指定できるようになりました。VRoid のサンプルキャラクター 4 体を追加しました。</span></li>
@@ -320,7 +325,7 @@
 <footer>
   <div class="wrap">
     <span><img src="assets/logo_wordmark.png" alt="Ugoki AI"></span>
-    <span>© 2026 Ugoki AI ・ <a href="https://huggingface.co/spaces/KanameYOkoYAMA/ugoki-studio" target="_blank" rel="noopener">Ugoki Studio（Hugging Face）</a></span>
+    <span>© 2026 Ugoki AI ・ <a href="https://huggingface.co/spaces/KanameYOkoYAMA/ugoki-studio" target="_blank" rel="noopener">Ugoki Studio（Hugging Face）</a> ・ <a href="https://x.com/real_UgokiAI" target="_blank" rel="noopener">X（@real_UgokiAI）</a></span>
   </div>
 </footer>
 
