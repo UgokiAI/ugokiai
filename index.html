@@ -93,6 +93,15 @@
   .news time { color: var(--muted); font-variant-numeric: tabular-nums; }
   .news .ver { font-weight: 700; color: var(--accent); }
 
+  .credits { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 28px; }
+  .credit h3 { margin: 0 0 6px; font-size: 18px; }
+  .credit h3 a { text-decoration: none; }
+  .credit p { margin: 0 0 6px; font-size: 14px; color: var(--muted); }
+  .credit .ref, .refs { font-size: 13px; color: var(--muted); }
+  .refs { margin: 0; padding-left: 1.2em; line-height: 1.7; }
+  .refs li { margin-bottom: 6px; }
+  .refs b { color: var(--ink); }
+  .credits .note { margin: 20px 0 0; font-size: 13px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 14px; }
   .notes { font-size: 14px; color: var(--muted); }
   .notes h3 { color: var(--ink); font-size: 16px; margin: 24px 0 4px; }
   .notes ul { margin: 0; padding-left: 1.2em; }
@@ -124,6 +133,7 @@
       <a href="#features">できること</a>
       <a href="#howto">使い方</a>
       <a href="#news">更新情報</a>
+      <a href="#data">学習データ</a>
       <a href="#notes">ご利用にあたって</a>
     </nav>
     <a class="btn btn-primary" href="https://huggingface.co/spaces/KanameYOkoYAMA/ugoki-studio" target="_blank" rel="noopener">デモを試す</a>
@@ -258,6 +268,36 @@
         <li><time datetime="2026-12-16">2026.12.16</time><span class="ver">v2.0</span>
           <span>Ugoki Studio を公開しました。</span></li>
       </ul>
+    </div>
+  </section>
+
+  <section id="data">
+    <div class="wrap">
+      <h2>学習データと謝辞</h2>
+      <p class="sub">Ugoki AI は、多くの研究者のみなさんが作り、公開してくださったモーションデータの上に成り立っています。
+        データを作り、共有してくださったすべての方に、心から感謝します。</p>
+      <div class="credits">
+        <div class="credit lead-credit">
+          <h3><a href="https://huggingface.co/datasets/ZeyuLing/MotionHub" target="_blank" rel="noopener">MotionHub</a></h3>
+          <p>さまざまなモーションデータセットを、共通の形式と英語の説明文でまとめたデータ集です。Ugoki AI は、このうち 1 人の動きと説明文の組を学習に使っています。</p>
+          <p class="ref">Z. Ling, B. Han, S. Li, J. Cheng, H. Shen, C. Zou.
+            “VersatileMotion: A Unified Framework for Motion Synthesis and Comprehension.” ECCV 2026.</p>
+        </div>
+        <p class="sub" style="margin:24px 0 12px">MotionHub に含まれる、次の元データセットを使っています。</p>
+        <ul class="refs">
+          <li><b>MotionGV（MotionMillion）</b> — K. Fan et al. “Go to Zero: Towards Zero-shot Motion Generation with Million-scale Data.” arXiv:2507.07095, 2025.</li>
+          <li><b>NTU RGB+D 120</b> — J. Liu et al. “NTU RGB+D 120: A Large-Scale Benchmark for 3D Human Activity Understanding.” IEEE TPAMI, 2020.</li>
+          <li><b>HumanML3D</b> — C. Guo et al. “Generating Diverse and Natural 3D Human Motions from Text.” CVPR 2022.</li>
+          <li><b>AMASS</b> — N. Mahmood et al. “AMASS: Archive of Motion Capture as Surface Shapes.” ICCV 2019.</li>
+          <li><b>HumanAct12</b> — C. Guo et al. “Action2Motion: Conditioned Generation of 3D Human Motions.” ACM MM 2020.</li>
+          <li><b>PerMo</b> — B. Kim et al. “PersonaBooth: Personalized Text-to-Motion Generation.” CVPR 2025.</li>
+          <li><b>GRAB</b> — O. Taheri et al. “GRAB: A Dataset of Whole-Body Human Grasping of Objects.” ECCV 2020.</li>
+          <li><b>EgoBody</b> — S. Zhang et al. “EgoBody: Human Body Shape and Motion of Interacting People from Head-Mounted Devices.” ECCV 2022.</li>
+          <li><b>Human3.6M</b> — C. Ionescu et al. “Human3.6M: Large Scale Datasets and Predictive Methods for 3D Human Sensing in Natural Environments.” IEEE TPAMI, 2014.</li>
+        </ul>
+        <p class="note">日本語の説明文は、これらの英語の説明文をもとに Ugoki AI で作成したものです。
+          各データセットのライセンスと利用条件に従い、研究・非商用の目的でのみ公開しています。</p>
+      </div>
     </div>
   </section>
 
